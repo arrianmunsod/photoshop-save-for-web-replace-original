@@ -2,6 +2,9 @@
 
 A Photoshop JSX script that automates image exporting and replacement using Save for Web (Legacy). Created for my daily work preparing technical site survey reports and documents, it eliminates repetitive manual tasks. Shared publicly for anyone who finds it useful.
 
+`Click the thumbnail to watch the demo on YouTube.`
+[![Watch the video](https://img.youtube.com/vi/uxwffOgA2bY/maxresdefault.jpg)](https://www.youtube.com/watch?v=uxwffOgA2bY)
+
 ## Features
 
 - Supports JPG, JPEG, and PNG images.
