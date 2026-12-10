@@ -63,3 +63,12 @@ This script was created to simplify a repetitive task in my professional reporti
 It is shared publicly so that others who encounter the same repetitive task can also benefit from it.
 
 Feel free to use it for personal or professional purposes.
+
+
+<p align="center">
+  <a href="https://github.com/arrianmunsod">
+    <strong>← BACK TO ARRIAN'S GITHUB PROFILE</strong>
+  </a>
+  <br>
+  <sub>Explore more projects, scripts, and technical documentation.</sub>
+</p>
